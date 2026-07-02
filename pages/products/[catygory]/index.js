@@ -12,12 +12,14 @@ function ProductsbyCatgory() {
     
     const roter = useRouter().query.catygory
     
-    const [product , setProduct] = useState(db)
+    const [product , setProduct] = useState([])
 
     const [searchKey , setSearchKey] =useState('')
 
     useEffect(() => {
-        setProduct(db[roter])
+        if (roter && db[roter]) {
+            setProduct(db[roter])
+        }
         setSearchKey('')
     }, [roter])
     
@@ -30,6 +32,7 @@ function ProductsbyCatgory() {
             setProduct(db[roter])
         }
     },[searchKey])
+
     
     return(
         <>
@@ -42,6 +45,7 @@ function ProductsbyCatgory() {
                 <h1>محصولات({roter})</h1>
                 <div className="row">
                 {
+                   Array.isArray(product) && 
                     product.map((item) => (
                         <div className="col" key={item.id}>
                             <ProductCard {...item}/>

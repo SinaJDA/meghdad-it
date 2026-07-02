@@ -10,25 +10,29 @@ function ProductsbyBrand() {
     const [productBrand , setProductBrand] = useState([])
 
     useEffect(() => {
-        setProductBrand(getProducts(brand))
-    },[brand])
+        if (catygory && brand) {
+            setProductBrand(getProducts(brand))
+        }
+    },[catygory, brand])
 
     const getProducts = (brand) =>{
+        if (!db[catygory]) return [] ;
         return db[catygory].filter(item => item.brand == brand)
     }
-    
-    console.log(getProducts);
-    
+        
     return(
        <div className="container">
         <div className="section">
             <h1>{brand}</h1>
             <div className="row">
-                {productBrand.map(item =>(
+                {
+                    Array.isArray(productBrand) &&
+                    productBrand.map(item =>(
                     <div className="col" key={item.id}>
                         <ProductCard {...item}/>
                     </div>
-                ))}
+                ))
+                }
             </div>
         </div>
        </div>
