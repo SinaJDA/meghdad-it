@@ -1,0 +1,210 @@
+{
+    "laptaps" : [
+        {
+            "id" : 1,
+            "image" : "https://meghdadit.com/files/product/awunkark648cip8xz6d1yw1a3l6prv34c8xe41hlrmpx3pikri[Medium].jpg",
+            "text" : "لپ تاپ 13 اینچی مایکروسافت مدل Surface Laptop 4 پردازنده Core i5-1135G7 رم 8GB حافظه 512GB SSD گرافیک Intel",
+            "price" : "103,950,000",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 2,
+            "image" : "https://meghdadit.com/files/product/kgawzry0bx7xjz5h5lwrxn6huy13xru2hzd30riayz4hnty8n5[Medium].jpg",
+            "text" : "لپ تاپ 14.4 اینچی مایکروسافت مدل Surface Laptop Studio پردازنده Core i7-11370H رم 32GB حافظه 1TB SSD گرافیک 4GB RTX3050Ti",
+            "price" : "230,180,000",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 3,
+            "image" : "https://meghdadit.com/files/product/aags0z2fjv4dpgg0tlserykc4p8qa7fwlortycawx21x7n8pyi[Medium].jpeg",
+            "text" : "لپ تاپ 15 اینچی مایکروسافت مدل Surface Laptop 5 پردازنده Core i7-1255U رم 8GB حافظه 256GB SSD گرافیک Intel",
+            "price" : "137,980,000",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 4,
+            "image" : "https://meghdadit.com/files/product/hlann8d4jr16ax6iy6tm8cbnrki5cgz1cgz4d8vxlubsbl53t2[Medium].jpg",
+            "text" : "لپ تاپ 13 اینچی مایکروسافت مدل Surface Laptop 4 پردازنده Core i5-1135G7 رم 8GB حافظه 512GB SSD گرافیک Intel",
+            "price" : "103,950,000",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 5,
+            "image" : "https://meghdadit.com/files/product/awunkark648cip8xz6d1yw1a3l6prv34c8xe41hlrmpx3pikri[Medium].jpg",
+            "text" : "لپ تاپ 15 اینچی مایکروسافت مدل Surface Laptop 4 پردازنده Core i7-1185G7 رم 32GB حافظه 1TB SSD گرافیک Intel",
+            "price" : "160,780,000",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 6,
+            "image" : "https://meghdadit.com/files/product/6hkrs0pu6zmhqmk7uuv1b57mm2z4olu55dwv16kuvtyu08rcq7[Medium].jpg",
+            "text" : "لپ تاپ لنوو 15.6 اینچی مدل V15 G4 پردازنده Athlon 7120U رم 8GB حافظه 256GB SSD گرافیک Radeon 610M",
+            "price" : "43,180,000",
+            "brand" : "lenovo"
+        },
+         {
+            "id" : 7,
+            "image" : "https://meghdadit.com/files/product/h2uuaqbo2z2tc4lrfq0e7wjcmnr5xaxxsla3bvo1v8wolllemp[Medium].jpg",
+            "text" : "لپ تاپ لنوو 15.6 اینچی مدل IdeaPad Slim 3 i7 13620H 16GB 1TB",
+            "price" : "96,300,000 ",
+            "brand" : "lenovo"
+        },
+         {
+            "id" : 8,
+            "image" : "https://meghdadit.com/files/product/tx411a3fev03yfy1a1pgpnsrcevqceqqc3o10fn3w6c4f36ffb[Medium].jpg",
+            "text" : "لپ تاپ 13 اینچی مایکروسافت مدل Surface Laptop 4 پردازنده Core i5-1135G7 رم 8GB حافظه 512GB SSD گرافیک Intel",
+            "price" : "lenovo",
+            "brand" : "microsoft"
+        },
+         {
+            "id" : 9,
+            "image" : "https://meghdadit.com/files/product/myov6bl33sc5hq4bzzgyy6ltlb3fqhot4ptgdz8fdgm44echmy[Medium].jpg",
+            "text" : "لپ تاپ لنوو 15.6 اینچی مدل LOQ 15IRX10-Core i7 13650HX 16GB 1TB RTX5050",
+            "price" : "175,280,000",
+            "brand" : "lenovo"
+        }
+    ],
+    "cameras" : [
+         {
+            "id" : 1 ,
+            "image" : "https://meghdadit.com/files/product/7n7pnyl48l00ozw7tmocyim430dspgsxg8mkrwsq3bae2up6c5[Medium].jpg",
+            "text" : "دوربین دیجیتال سونی مدل Alpha a6400 با لنز Kit 16-50mm",
+            "price" : "ناموجود",
+            "brand" : "sony"
+        },
+        {
+            "id" : 2 ,
+            "image" : "https://meghdadit.com/files/product/r8cv1q0ihsqto1lgssq4cud1g1s8q4cb8j4qwrcs2zqm6y8pm1[Medium].jpg",
+            "text" : "دوربین عکاسی دیجیتال سونی مدل ZV-1",
+            "price" : "ناموجود",
+            "brand" : "sony"
+        },
+        {
+            "id" : 3 ,
+            "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkHZMn-Midere95yai8chWFkQmH11mChFAwhcgR90uaA&s=10",
+            "text" : "دوربین دیجیتال سونی سایبر شات اچ ایکس 400",
+            "price" : "ناموجود",
+            "brand" : "sony"
+        },
+        {
+            "id" : 4 ,
+            "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrHDnfmnAH1E6mk6aDsUJy4KZRmdVskSQC-3kV0tHXuA&s=10",
+            "text" : "دوربین دیجیتال نیکون دی 7000 کیت 140-18",
+            "price" : "ناموجود",
+            "brand" : "nikon"
+        },
+        {
+            "id" : 5 ,
+            "image" : "https://meghdadit.com/files/product/qkgcgetr8gmypmlabn4nvfywrnyp183lnv8qligegyy3om820s[Medium].jpg",
+            "text" : "دوربین دیجیتال نیکون دی 3200 کیت 55-18",
+            "price" : "ناموجود",
+            "brand" : "nikon"
+        },
+        {
+            "id" : 6 ,
+            "image" : "https://meghdadit.com/files/product/poydmy13nsfo1pruj8qwda8i0nh5vxuq1kpgp06bp3fxzce5lw[Medium].jpg",
+            "text" : "دوربین دیجیتال پاناسونیک مدل LUMIX DMC-FZ2500",
+            "price" : "ناموجود",
+            "brand" : "panasonic"
+        },
+        {
+            "id" : 7 ,
+            "image" : "https://meghdadit.com/files/product/4ccuyxide4sohkv2167g28hp38yhkggtj16snfh6lzuatu1qii[Medium].jpg",
+            "text" : "دوربین دیجیتال پاناسونیک مدل لومیکس دی ام سی-جی اف 3",
+            "price" : "ناموجود",
+            "brand" : "panasonic"
+        },
+        {
+            "id" : 8 ,
+            "image" : "https://meghdadit.com/files/product/hhpsmkigbmq1jn8qvtupxidd32ve7thwkp7e48ukfyy52xikg8[Medium].jpg",
+            "text" : "دوربین دیجیتال سامسونگ مدل دبلیو بی 2100",
+            "price" : "ناموجود",
+            "brand" : "samsung"
+        }
+    ],
+    "phone" :
+    [
+        {
+            "id" :1 ,
+            "image" : "https://meghdadit.com/files/product/xpclovivgvudvftqhchltf4xnb35vpw1sl1zplkrmtaf2dn47z[Medium].jpg",
+            "text" : "گوشی موبایل اپل مدل iPhone 16 ظرفیت 128 گیگابایت و رم 8 گیگابایت دو سیم کارت",
+            "price" : "188,000,000",
+            "brand" : "apple"
+        },
+        {
+            "id" :2 ,
+            "image" : "https://meghdadit.com/files/product/yrky8vqbz2g86uuh5bzpcu3wzcw4ttpipq3c61e7jhc5mrx7up[Medium].png",
+            "text" : "گوشی موبایل اپل مدل iPhone 13 Not Active ظرفیت 128GB دو سیم کارت",
+            "price" : "ناموجود",
+            "brand" : "apple"
+        },
+        {
+            "id" :3 ,
+            "image" : "https://meghdadit.com/files/product/tlem5br52o8z28edmsw6u601tyspuq3d075zclb6cg6ueo0xus[Medium].png",
+            "text" : "گوشی موبایل اپل مدل iPhone 13 Pro ظرفیت 256GB دو سیم کارت",
+            "price" : "ناموجود",
+            "brand" : "apple"
+        },
+        {
+            "id" :4 ,
+            "image" : "https://meghdadit.com/files/product/pua04p33edvgtiy3rex5mkc50nxrqsu7l6cybhgqqlra4oogkw[Medium].jpg",
+            "text" : "گوشی موبایل اپل مدل iPhone 11 Pro با ظرفیت 256 گیگابایت تک سیم کارت",
+            "price" : "ناموجود",
+            "brand" : "apple"
+        },
+        {
+            "id" :5 ,
+            "image" : "https://meghdadit.com/files/product/qidfxeeeo50daovulo1kdmwllxfmgvc2pq2izktrwwpdzuh4ni[Medium].png",
+            "text" : "گوشی موبایل اپل مدل iPhone 13 Pro Max ظرفیت 128GB دو سیم کارت",
+            "price" : "ناموجود",
+            "brand" : "apple"
+        },
+        {
+            "id" :6,
+            "image" : "https://meghdadit.com/files/product/cbti3so566fwuqczw5f5r85lumkxp44cks0ig8rrynsv54o5y3[Medium].jpg",
+            "text" : "گوشی موبایل سامسونگ مدل Galaxy A55 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت با قابلیت 5G- ویتنام",
+            "price" : "80,000,000 ",
+            "brand" : "samsung"
+        },
+        {
+            "id" :7 ,
+            "image" : "https://meghdadit.com/files/product/7cgh8y7e2os6zlqirzd4pzjn8im28du0grfrbihado8sbucdfx[Medium].jpg",
+            "text" : "گوشی موبایل سامسونگ مدل Galaxy S25 Ultra ظرفیت 256 گیگابایت رم 12 گیگابایت 5G ویتنام",
+            "price" : "203,800,000",
+            "brand" : "samsung"
+        }
+    ],
+
+    "console" : 
+    [
+        {
+            "id" : 1,
+            "image" : "https://meghdadit.com/files/product/mbhhkcuiwmcktbz70qcy65ldfkznxfpfdwxon65lz7tb655bmx[Medium].png",
+            "text" : "کنسول بازی مایکروسافت مدل Xbox Series S با ظرفیت 512 گیگابایت",
+            "price" :"70,510,000",
+            "brand" : "xbox"
+        },
+        {
+            "id" : 2,
+            "image" : "https://meghdadit.com/files/product/kfpexv35wsoafe0mie0gpgtk5vu0wrej4etsjhxzlbwrjhebgy[Medium].png",
+            "text" : "کنسول بازی مایکروسافت مدل Xbox Series X با ظرفیت 1 ترابایت",
+            "price" :"124,575,000",
+            "brand" : "xbox"
+        },
+        {
+            "id" : 3,
+            "image" : "https://meghdadit.com/files/product/d6to67tho6x2gqlcmk8yk4k5gqiefg5azmcotu6zt121rlhzxw[Medium].jpg",
+            "text" : "کنسول بازی نینتندو مدل Switch OLED Model with White Joy-Con",
+            "price" :"61,710,000",
+            "brand" : "nantendo"
+        },
+        {
+            "id" : 4,
+            "image" : "https://meghdadit.com/files/product/u16ljdx1jrsc567rszc0h87b5z6j4l0lqjhhj1po06522z3g54[Medium].jpg",
+            "text" : "کنسول بازی سونی پلی استيشن 5 اسلیم دیسک خور Playstation 5 Slim",
+            "price" :"98,120,000",
+            "brand" : "ps"
+        }
+    ]
+    
+}

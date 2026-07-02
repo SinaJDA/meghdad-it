@@ -1,0 +1,26 @@
+.dv{
+    height: 400px;
+    background-image: url("../public/img/cpfdogfpvunt4k6710m65fsb1e03jukx8njzkgihv47stdyzkn.jpg");
+    animation: bgimage 10s infinite ease-in-out;
+    margin-bottom: 50px;
+}
+
+@keyframes bgimage {
+    40%{
+        background-image: url("../public/img/ic1ryoab1h2yfc4q5p2icploqoli6wsq1nqppwmc0blqnagxx7.png");
+    }
+    80%{
+        background-image: url("../public/img/n5o101gfu5l7f7ztfaxs4416zjn2rw3l1gw115psm88a1bpy34.png");
+    }
+
+}
+
+
+@media screen and (max-width : 480px){
+    .dv{
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100px;
+}
+}
