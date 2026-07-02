@@ -12,7 +12,7 @@ function ProductsbyCatgory() {
     
     const roter = useRouter().query.catygory
     
-    const [product , setProduct] = useState(db[roter])
+    const [product , setProduct] = useState(db)
 
     const [searchKey , setSearchKey] =useState('')
 
@@ -30,6 +30,7 @@ function ProductsbyCatgory() {
             setProduct(db[roter])
         }
     },[searchKey])
+    
     return(
         <>
         <div className="container">

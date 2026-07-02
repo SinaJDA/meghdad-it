@@ -17,6 +17,7 @@ function ProductsbyBrand() {
         return db[catygory].filter(item => item.brand == brand)
     }
     
+    console.log(getProducts);
     
     return(
        <div className="container">
